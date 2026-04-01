@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-server/
+dist-electron/
+
+# Data & uploads (runtime-generated)
+data/
+uploads/
+logs/
+
+# Environment (contains secrets)
+.env
+
+# PM2 / process logs
+backend.out.log
+backend.err.log
+server-start.log
+
+# Electron packaging output
+release/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build cache
+*.tsbuildinfo

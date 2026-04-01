@@ -1,0 +1,72 @@
+TECH STACK 
+admin-dashboard/
+├─ src/
+│  ├─ pages/
+│  │  ├─ Dashboard.tsx
+│  │  ├─ ChatPanel.tsx
+│  │  ├─ CaseHistory.tsx
+│  ├─ components/
+│  │  ├─ ChatCard.tsx
+│  │  ├─ ReplyBox.tsx
+│  │  ├─ Sidebar.tsx
+│  ├─ api/
+│  │  ├─ chatApi.ts
+│  │  ├─ caseApi.ts
+
+
+INPUT INTELLIGENCE PACK V1
+src/services/intelligence/
+├─ modelAlias.ts
+├─ hinglishDictionary.ts
+├─ missingDataGate.ts
+├─ conversationMemory.ts
+├─ inputProcessor.ts
+
+
+Current Pattern Intelligence V2
+src/services/intelligence/
+├─ currentPatternV2.ts
+├─ currentBehaviorRules.ts
+├─ currentSignalInterpreter.ts
+├─ currentConfidence.ts
+
+
+Panic Intelligence V2
+New structure
+src/services/intelligence/
+├─ panicFamilies.ts
+├─ panicKeywordEngine.ts
+├─ panicConflictResolver.ts
+├─ panicConfidenceV2.ts
+├─ panicIntelligenceV2.ts
+
+
+Restore Intelligence V2
+src/services/intelligence/
+├─ restoreFamilies.ts
+├─ restoreStageRules.ts
+├─ restoreKeywordEngine.ts
+├─ restoreConfidenceV2.ts
+├─ restoreIntelligenceV2.ts
+
+Reply Intelligence V2
+src/services/intelligence/
+├─ replyProfiles.ts
+├─ replyFormatter.ts
+├─ followupEngine.ts
+├─ replyStyleEngine.ts
+├─ replyIntelligenceV2.ts
+
+
+Done — I added Fusion Engine V1 to the system canvas.
+
+It now includes:
+
+fusionWeights.ts
+fusionConflict.ts
+fusionConfidence.ts
+fusionResolver.ts
+fusionEngineV1.ts
+orchestrator integration pattern
+final decision output structur
+
